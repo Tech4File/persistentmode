@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Courtyard - 3D trial</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #1b1f27; overflow: hidden; }
+      #game { width: 100vw; height: 100vh; display: block; }
+      #hud {
+        position: fixed; top: 1rem; left: 1rem; color: #ffd166;
+        font: 600 1rem/1.4 ui-monospace, monospace; letter-spacing: 0.04em;
+        text-shadow: 0 1px 2px #000;
+      }
+      #help { position: fixed; bottom: 1rem; left: 1rem; color: #9aa5b8; font: 0.85rem/1.4 system-ui, sans-serif; }
+    </style>
+    <script type="importmap">
+      { "imports": { "three": "https://unpkg.com/three@0.169.0/build/three.module.js" } }
+    </script>
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="hud">Score 000  Time 0:00</div>
+    <div id="help">A / D or arrows to move, Space to jump</div>
+    <script type="module" src="src/main.mjs"></script>
+  </body>
+</html>

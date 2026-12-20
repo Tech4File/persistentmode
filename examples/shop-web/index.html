@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Northline — small goods</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <h1>Northline</h1>
+      <p id="cart-summary" class="cart">Cart is empty</p>
+    </header>
+    <main>
+      <section id="app" aria-label="Products"></section>
+      <section class="checkout">
+        <h2>Checkout</h2>
+        <form id="checkout">
+          <input type="email" name="email" placeholder="Email" />
+          <input type="text" name="address" placeholder="Shipping address" />
+          <button type="submit">Place order</button>
+        </form>
+      </section>
+    </main>
+    <script type="module" src="js/app.mjs"></script>
+  </body>
+</html>

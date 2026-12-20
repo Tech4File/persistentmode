@@ -1,0 +1,2 @@
+# Path to the machine-wide install that holds the playbooks, prompts and the loop.
+# Written by scripts/install.sh. Read-only for the agent; edit only if you moved the install.

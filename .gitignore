@@ -1,0 +1,19 @@
+# The agent's own state folder. Installed per project, never tracked.
+.persistent-mode/
+# Except the trial fixtures in examples/, where the job folder is part of the example.
+!examples/*/.persistent-mode/
+!examples/*/.persistent-mode/**
+
+# Legacy stop marker from earlier versions.
+STOP
+
+# The built download (scripts/package.py).
+release/
+
+__pycache__/
+*.pyc
+
+# Test and tool litter.
+.pytest_cache/
+node_modules/
+*.log

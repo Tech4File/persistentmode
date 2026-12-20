@@ -1,0 +1,55 @@
+This is free and unencumbered software released into the public domain.
+
+Anyone is free to copy, modify, publish, use, compile, sell, or distribute this software, either in source code form or
+as a compiled binary, for any purpose, commercial or non-commercial, and by any means.
+
+In jurisdictions that recognize copyright laws, the author or authors of this software dedicate any and all copyright
+interest in the software to the public domain. We make this dedication for the benefit of the public at large and to
+the detriment of our heirs and successors. We intend this dedication to be an overt act of relinquishment in
+perpetuity of all present and future rights to this software under copyright law.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+For more information, please refer to <https://unlicense.org>
+
+---
+
+NOTICES — these are statements of fact about what this project is, not conditions on your use of it. Nothing below
+restricts anything the paragraph above grants.
+
+1. No ownership claimed. This project claims no copyright, no authorship rights and no trademark in anything here. The
+   text in this repository describes a working style — keep going on a task, one verified step at a time, until it is
+   genuinely done — and a set of small local scripts that help apply it. It is offered as-is, to anybody, for any use,
+   including education, research, hobby projects and commercial work.
+
+2. Not affiliated with anyone. This project is not connected to, endorsed by, sponsored by or approved by OpenAI,
+   Anthropic, Roo Code, Zoo Code, Kilo Code, Cline, Cursor, GitHub, Microsoft, Google, Windsurf, or any other IDE,
+   extension, model or vendor. The names of those products belong to their owners, appear here only to say which file
+   a tool reads or which tool you are running, and are used descriptively. No logo, brand asset, screenshot or
+   proprietary code from any of them is included or redistributed.
+
+3. Nothing copied. No prompt text, source code or asset from ChatGPT, OpenAI or any other product or project was
+   copied into this repository. "Persistent mode" here is a plain description of a behaviour, not the name of anyone's
+   feature, and not a claim to one.
+
+4. Costs are yours. Running an agent spends tokens, API quota, time and electricity, and your provider bills you for
+   it. A loop spends more than a single answer by design. You set the limits in your own tool; this project cannot
+   refund, cap or predict that spend.
+
+5. No warranty of results. These are text instructions and small scripts. They cannot make a model capable of
+   something it cannot do, and nothing here promises a correct, complete, saleable or safe artifact. Review and test
+   whatever an agent produces before you rely on it, and keep a commit or backup you can return to.
+
+6. Your data stays local. This software makes no network calls of its own, has no telemetry, no accounts and no
+   analytics. Everything it writes is a local file in the project you point it at. Your agent's own API traffic goes
+   to the provider you configured, under their terms.
+
+7. Other people's rules still apply. If you use this on a client's or employer's project, or with a tool whose terms
+   forbid it, their contract, security policy and licence terms govern — not this file. Assets a model generates are
+   covered by your provider's terms and any upstream licences, not by this project.
+
+8. Contributing. Anything you send here is understood to be offered under the same public-domain dedication above.
+   No contributor agreement, no restrictions, no attribution required.
